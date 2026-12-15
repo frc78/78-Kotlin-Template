@@ -46,3 +46,12 @@ operator fun Vector<N2>.component2(): Double {
 fun pd25(teeth: Int): Distance {
     return (.25 / sin(PI / teeth)).inches
 }
+
+/**
+ * Returns the pitch diameter of a #35 chain sprocket
+ *
+ * @param teeth The number of teeth on the sprocket
+ */
+fun pd35(teeth: Int): Distance {
+    return (.375 / sin(PI / teeth)).inches
+}
