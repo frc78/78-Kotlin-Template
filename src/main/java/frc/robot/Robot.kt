@@ -8,7 +8,6 @@ import org.littletonrobotics.junction.LoggedRobot
 import org.littletonrobotics.junction.Logger
 import org.littletonrobotics.junction.networktables.LoggedNetworkChooser
 import org.littletonrobotics.junction.networktables.NT4Publisher
-import org.wpilib.driverstation.DriverStation
 import org.wpilib.driverstation.internal.DriverStationBackend
 import org.wpilib.system.DataLogManager
 import org.wpilib.util.UsageReporting
@@ -34,8 +33,6 @@ object Robot : LoggedRobot() {
             SignalLogger.setPath("/U/ctre-logs")
             SignalLogger.start()
         }
-        // Record both DS control and joystick data
-        DriverStation.startDataLog(DataLogManager.getLog())
         SwerveDrivetrain.registerTelemetry(Telemetry::telemeterize)
     }
 
